@@ -1,0 +1,22 @@
+h1{
+    color: blue;
+    text-align: center;
+
+}
+.exclusive{
+    color: aqua;
+    text-align: justify;
+}
+.cuadro{
+    background-color: lightblue;
+    padding: 20px;
+    display: inline-block;
+    border radius: 10px;
+}
+body{
+    background-color: gray;
+    color: white
+}
+.titulo{
+    font-size: 40px
+}
